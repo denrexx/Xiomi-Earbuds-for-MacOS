@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>RedmiControl</string>
+<key>CFBundleIdentifier</key><string>com.github.denrexx.RedmiControl</string>
+<key>CFBundleIconFile</key><string>Icon.icns</string>
+<key>CFBundleName</key><string>Redmi Control</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>3</string>
+<key>CFBundleShortVersionString</key><string>0.2.1</string>
+<key>LSMinimumSystemVersion</key><string>14.2</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Read battery levels and adjust noise control and EQ on your REDMI Buds 8 Lite.</string>
+<key>NSBluetoothPeripheralUsageDescription</key><string>Connect to REDMI Buds 8 Lite.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Filter audio playing through your earbuds in real time. Audio is never stored or sent anywhere.</string>
+<key>CFBundleDevelopmentRegion</key><string>en_US</string>
+</dict></plist>
